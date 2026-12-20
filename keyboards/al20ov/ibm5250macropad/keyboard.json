@@ -1,0 +1,56 @@
+{
+    "manufacturer": "al20ov",
+    "keyboard_name": "al20ov/ibm5250macropad",
+    "maintainer": "al20ov",
+    "bootloader": "rp2040",
+    "features": {
+        "bootmagic": true,
+        "nkro": true
+    },
+    "matrix_pins": {
+        "direct": [
+            ["GP14", null, null, null, null, null, null],
+            ["GP15", "GP18", "GP19", "GP20", "GP21", "GP22", "GP26"],
+            ["GP7", "GP8", "GP9", "GP10", "GP11", "GP12", "GP13"],
+            ["GP0", "GP1", "GP2", "GP3", "GP4", "GP5", "GP6"]
+        ]
+    },
+    "processor": "RP2040",
+    "url": "",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x0000",
+        "vid": "0xFEED"
+    },
+    "layouts": {
+        "LAYOUT": {
+            "layout": [
+                {"matrix": [0, 0], "label": "0,0", "x": 3, "y": 0 },
+
+                {"matrix": [1, 0], "label": "1,0", "x": 0, "y": 1.25 },
+                {"matrix": [1, 1], "label": "2,0", "x": 1, "y": 1.25 },
+                {"matrix": [1, 2], "label": "3,0", "x": 2, "y": 1.25 },
+                {"matrix": [1, 3], "label": "4,0", "x": 3, "y": 1.25 },
+                {"matrix": [1, 4], "label": "5,0", "x": 4.25, "y": 0.5 },
+                {"matrix": [1, 5], "label": "6,0", "x": 5.5, "y": 0.75 },
+                {"matrix": [1, 6], "label": "7,0", "x": 6.75, "y": 0.5 },
+
+                {"matrix": [2, 0], "label": "8,0", "x": 0, "y": 2.25 },
+                {"matrix": [2, 1], "label": "9,0", "x": 1, "y": 2.25 },
+                {"matrix": [2, 2], "label": "10,0", "x": 2, "y": 2.25 },
+                {"matrix": [2, 3], "label": "11,0", "x": 3, "y": 2.25 },
+                {"matrix": [2, 4], "label": "12,0", "x": 4.5, "y": 1.75 },
+                {"matrix": [2, 5], "label": "13,0", "x": 5.5, "y": 1.75 },
+                {"matrix": [2, 6], "label": "14,0", "x": 6.5, "y": 1.75 },
+
+                {"matrix": [3, 0], "label": "15,0", "x": 0, "y": 3.25 },
+                {"matrix": [3, 1], "label": "16,0", "x": 1, "y": 3.25 },
+                {"matrix": [3, 2], "label": "17,0", "x": 2, "y": 3.25 },
+                {"matrix": [3, 3], "label": "18,0", "x": 3, "y": 3.25 },
+                {"matrix": [3, 4], "label": "19,0", "x": 4.25, "y": 3 },
+                {"matrix": [3, 5], "label": "20,0", "x": 5.5, "y": 2.75 },
+                {"matrix": [3, 6], "label": "21,0", "x": 6.75, "y": 3 }
+            ]
+        }
+    }
+}
